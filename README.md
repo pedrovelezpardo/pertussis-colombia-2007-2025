@@ -2,9 +2,9 @@
 
 Code, data and outputs for:
 
-> Cardona D, Segura Cardona A, Segura Cardona A, Velez-Pardo P. **Pertussis in Colombia before and after the introduction of maternal pertussis vaccination, a nationwide analysis of surveillance microdata, 2007–2025.** Manuscript in preparation for *Frontiers in Public Health*, Research Topic "Bordetella Pertussis in the 21st Century: Surveillance, Immunity, and Control of a Resurgent Pathogen".
+> Cardona D, Segura Cardona A, Segura Cardona A, Velez-Pardo P. **Pertussis in Colombia before and after the introduction of maternal pertussis vaccination, a nationwide analysis of surveillance microdata, 2007–2025.** Manuscript under review in *Frontiers in Public Health*, Research Topic "Bordetella Pertussis in the 21st Century: Surveillance, Immunity, and Control of a Resurgent Pathogen".
 
-Version 1.0.0, the one used for the article, is archived in Zenodo: https://doi.org/10.5281/zenodo.24182502 (all versions: https://doi.org/10.5281/zenodo.24182501).
+Version 1.1.0, the one used for the revised article, is archived in Zenodo: https://doi.org/10.5281/zenodo.25013188 (all versions: https://doi.org/10.5281/zenodo.24182501). Version 1.0.0 (https://doi.org/10.5281/zenodo.24182502) accompanied the submitted manuscript; version 1.1.0 changes only the labels of Figures 2B and 5.
 
 The study analyses the 17,021 confirmed pertussis cases notified to Colombia's national public health surveillance system (SIVIGILA, event 800) between 2007 and 2025, using the anonymised case-level microdata published by the Instituto Nacional de Salud (INS). It links them to population projections, census poverty and ethnicity data and municipal boundaries from DANE, municipal health indicators from TerriData (DNP) and WHO/UNICEF estimates of national immunization coverage (WUENIC).
 

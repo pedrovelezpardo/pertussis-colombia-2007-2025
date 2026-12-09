@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the article (in preparation) and this repository."
+message: "If you use this code or data, please cite the article (under review) and this repository."
 title: "Pertussis in Colombia, 2007–2025: code and data for a nationwide analysis of surveillance microdata"
 type: software
 authors:
@@ -20,9 +20,9 @@ authors:
     affiliation: "Universidad CES, Medellín, Colombia"
     orcid: "https://orcid.org/0009-0006-3850-0440"
 repository-code: "https://github.com/pedrovelezpardo/pertussis-colombia-2007-2025"
-doi: 10.5281/zenodo.24182502
-version: 1.0.0
-date-released: 2026-11-12
+doi: 10.5281/zenodo.25013188
+version: 1.1.0
+date-released: 2026-12-09
 license:
   - MIT
   - CC-BY-4.0
