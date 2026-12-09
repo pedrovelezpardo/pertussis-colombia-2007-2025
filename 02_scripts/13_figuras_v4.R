@@ -16,6 +16,8 @@
 #   5: pendientes del control prenatal por grupo de edad del modelo conjunto.
 #   6A: modelo principal sin el tipo de confirmación; 6B: indígenas frente a lactantes sin
 #       pertenencia étnica, el mismo grupo del texto y de la tabla S5; 6C: IC por quintil.
+# Revisión 1 (09-12-2026, comentario 1 del Revisor 2): en 2B y 5 la epidemia de 2011–2013 ya no se rotula
+#   «before maternal Tdap», porque la Tdap materna se introdujo en 2013; ahora dice «Tdap introduced 2013», del mismo largo que el rótulo anterior.
 # =============================================================================
 suppressMessages({ library(data.table); library(sf) })
 source("02_scripts/00_tema_figuras.R")
@@ -111,8 +113,8 @@ lab_age <- c(`<6 wk` = "<6 weeks", `6–8 wk` = "6–8 weeks", `2–3 mo` = "2�
              `5–9 y` = "5–9 years", `10–14 y` = "10–14 years", `15–19 y` = "15–19 years", `20–39 y` = "20–39 years",
              `40–59 y` = "40–59 years", `60+ y` = "≥60 years")
 ro <- em$ror[grupo %in% ord & contraste %in% c("RoR 2011-2013", "RoR 2025")]
-ro[, `:=`(serie = factor(fifelse(contraste == "RoR 2025", "2025 epidemic", "2011–2013 epidemic\n(before maternal Tdap)"),
-                         levels = c("2011–2013 epidemic\n(before maternal Tdap)", "2025 epidemic")),
+ro[, `:=`(serie = factor(fifelse(contraste == "RoR 2025", "2025 epidemic", "2011–2013 epidemic\n(Tdap introduced 2013)"),
+                         levels = c("2011–2013 epidemic\n(Tdap introduced 2013)", "2025 epidemic")),
           per = fifelse(contraste == "RoR 2025", "2025", "2011–2013"),
           edad = factor(lab_age[grupo], levels = rev(lab_age[ord])))]
 p2b <- ggplot(ro, aes(est, edad, colour = per)) +
@@ -220,7 +222,7 @@ est_lab <- c("<2 months", "2–5 months", "6–11 months", "1–9 years", "≥10
 cj[, est := factor(est_lab[match(sub("CPN, ", "", termino), est_lev)], levels = rev(est_lab))]
 cj[, per := factor(fifelse(modelo == "Conjunto 2025", "2025", "2011–2013"), levels = c("2011–2013", "2025"))]
 cj[, y := as.integer(est) + fifelse(per == "2025", 0.17, -0.17)]
-lb5c <- cj[est == "<2 months"][, .(y = y, txt = fifelse(per == "2025", "2025", "2011–2013 (before maternal Tdap)"))]
+lb5c <- cj[est == "<2 months"][, .(y = y, txt = fifelse(per == "2025", "2025", "2011–2013 (Tdap introduced 2013)"))]
 p5 <- ggplot(cj, aes(rr, y, colour = per)) +
   geom_vline(xintercept = 1, colour = line_col, linewidth = 0.3) +
   geom_errorbar(aes(xmin = lo, xmax = hi), width = 0, linewidth = 0.45, orientation = "y") +
